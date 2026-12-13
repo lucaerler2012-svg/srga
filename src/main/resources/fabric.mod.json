@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "autototem",
+  "version": "${version}",
+  "name": "AutoTotem",
+  "description": "Tauscht nach einem Totem-Pop sofort ein neues Totem in die Offhand.",
+  "environment": "client",
+  "mixins": ["autototem.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
